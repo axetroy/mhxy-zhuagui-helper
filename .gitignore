@@ -1,0 +1,6 @@
+debug_*/*.png
+debug_*/*.jpg
+debug.png
+__pycache__
+models
+.venv

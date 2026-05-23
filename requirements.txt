@@ -1,0 +1,9 @@
+mss
+opencv-python
+numpy
+paddleocr
+paddlepaddle==3.2.1
+pywin32
+onnxruntime-directml
+opencv-python
+rapidocr_onnxruntime
